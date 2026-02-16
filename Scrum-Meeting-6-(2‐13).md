@@ -1,0 +1,1 @@
+All team members met to divide UML tasks between each other and update each other on current backend, frontend, and AI code statuses. 
