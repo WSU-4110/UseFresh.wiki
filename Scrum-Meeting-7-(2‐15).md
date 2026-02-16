@@ -1,0 +1,1 @@
+All team members met to review code that is to be pushed to Sprint1 branch and resolve merge conflicts.
