@@ -1,0 +1,1 @@
+All team members met to finalize decisions and methodology of presenting for Presentation 02.
