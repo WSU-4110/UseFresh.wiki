@@ -6,9 +6,12 @@
 ## Time:
 1 hour 20 minutes
 
-## Members present:
+## Members Present:
 * Natalia
 * Gloria
 * Hamsini
 * Sanika
 * Zainab
+
+## Next Steps:
+* Each member will work on their given feature and present the work they have conducted in the next meeting. 
