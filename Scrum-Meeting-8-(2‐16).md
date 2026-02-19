@@ -16,5 +16,8 @@
 ## Blockers:
 * None
 
+Next Steps:
+* Next meeting determines the requirements that the team should focused on during sprint 2. 
+
 
 
