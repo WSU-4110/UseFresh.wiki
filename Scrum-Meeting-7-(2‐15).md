@@ -1,8 +1,10 @@
-All team members met to review code that is to be pushed to Sprint1 branch and resolve merge conflicts.
+## Summary:
+* All team members met to review code that is to be pushed to Sprint1 branch and resolve merge conflicts.
 
-Meeting time: 2 hours
+## Meeting time: 
+* 2 hours
 
-Members:
+## Members:
 
 * Natalia: Pushed code to personal branch and sprint 1 branch. Resolved merge conflicts.
 
