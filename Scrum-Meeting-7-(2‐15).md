@@ -16,5 +16,5 @@
 
 * Hamsini: Pushed code to sprint1 branch. 
 
-Next Steps:
+## Next Steps:
 * Determine the structure and flow of the features to display for presentation02.
