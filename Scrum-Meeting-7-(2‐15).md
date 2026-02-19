@@ -15,3 +15,6 @@
 * Sanika: Pushed code to personal branch and sprint1 branch. 
 
 * Hamsini: Pushed code to sprint1 branch. 
+
+Next Steps:
+* Determine the structure and flow of the features to display for presentation02.
