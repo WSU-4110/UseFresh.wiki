@@ -5,7 +5,7 @@
 * Collaboratively worked on creating the project slideshow.
 
 ## Time:
-Not specified
+1 hour
 
 ## Members Present:
 * Natalia
