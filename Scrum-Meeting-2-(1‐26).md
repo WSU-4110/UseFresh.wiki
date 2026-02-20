@@ -4,7 +4,7 @@
 * Timed the full presentation to confirm it fit within the 10-minute limit.
 
 ## Time:
-10 minutes
+30 minutes
 
 ## Members Present:
 * Natalia
