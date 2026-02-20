@@ -1,10 +1,21 @@
-In this meeting,
+## Summary:
+* Assigned team roles and responsibilities for the project.
+* Finalized the tech stack as MERN (MongoDB, Express, React, Node.js).
+* Began preparing for Presentation 1.
+* Collaboratively worked on creating the project slideshow.
 
-We decided the different roles that teammates would have and prepared for presentation 1.
-We finalized our tech stack: MERN
+## Time:
+Not specified
 
-We worked on creating our slideshow.
+## Members Present:
+* Natalia
+* Gloria
+* Hamsini
+* Sanika
+* Zainab
 
-Backend: Sanika and Zainab
-Frontend: Natalia and Gloria
-AI: Hamsini
+## Next Steps:
+* Backend (Sanika and Zainab) will begin setting up the server and database structure.
+* Frontend (Natalia and Gloria) will start building the initial UI components.
+* AI (Hamsini) will begin researching and planning the AI integration.
+* Continue refining the slideshow in preparation for Presentation 1.
