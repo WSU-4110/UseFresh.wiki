@@ -5,7 +5,7 @@
 * Agreed on coding conventions and structure to ensure smoother integration and easier future pushes.
 
 ## Time:
-Not specified
+1 hour
 
 ## Members Present:
 * Natalia
