@@ -1,5 +1,17 @@
-For this meeting, we practiced our presentation 1.
+## Summary:
+* Practiced Presentation 1 as a team.
+* Ran through the entire presentation to ensure everyone was comfortable with their assigned parts.
+* Timed the full presentation to confirm it fit within the 10-minute limit.
 
-We ran through everything and made sure everyone was doing their part. 
+## Time:
+10 minutes
 
-We timed it to 10 min
+## Members Present:
+* Natalia
+* Gloria
+* Hamsini
+* Sanika
+* Zainab
+
+## Next Steps:
+* Continue refining individual sections and make any necessary adjustments to improve clarity and timing before the final presentation.
