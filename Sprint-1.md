@@ -1,1 +1,0 @@
-These are the meetings we had to discuss Sprint 1.
