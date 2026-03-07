@@ -9,12 +9,18 @@ Began preparing for Presentation 2.
 
 # Members Present:
 Natalia
+
 Gloria
+
 Hamsini
+
 Sanika
+
 Zainab
 
 # Next Steps:
 Backend (Sanika and Zainab) will implement Adding, Deleting, Updating, and Getting items.
+
 Frontend (Natalia and Gloria) will continue building the UI components (Adding, Deleting items, etc.)
+
 AI (Hamsini) will connect AI model to data in database and work on scanner.
