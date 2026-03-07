@@ -1,5 +1,5 @@
 # Summary:
-Teammates broke out into break rooms to code review backend and frontend.
+Teammates broke out into break rooms to code review backend and frontend code.
 Team members ensured that each other's work was up to date.
 Assigned functionalities to work on for Sprint 2.
 Began preparing for Presentation 2.
