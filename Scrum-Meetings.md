@@ -10,7 +10,7 @@
 - [Meeting 6](Scrum-Meeting-6-2-13)
 - [Meeting 7](Scrum-Meeting-7-2-15)
 - [Meeting 8](Scrum-Meeting-8-2-16)
-- [Meeting 9](Scrum-Meeting-9-2-23)
+- [Meeting 9](Scrum-Meeting-9-2-27)
 - [Meeting 10](Scrum-Meeting-10-3-6)
 - [Meeting 11](Scrum-Meeting-11-3-9)
 - [Meeting 12](Scrum-meeting-12-3-26)
