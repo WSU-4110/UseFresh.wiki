@@ -2,7 +2,7 @@
 - [Home](Home)
 
 ## Scrum Meetings
-- [Meeting 1](Scrum-Meeting-1-21)
+- [Meeting 1](Scrum-Meeting-1-1-21)
 - [Meeting 2](Scrum-Meeting-2-1-26)
 - [Meeting 3](Scrum-Meeting-3-2-2)
 - [Meeting 4](Scrum-Meeting-4-2-5)
