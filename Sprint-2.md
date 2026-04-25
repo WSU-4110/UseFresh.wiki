@@ -1,16 +1,16 @@
-### Sprint 2 Planning
+### Sprint 2 Retrospective
 
-Sprint 2 planning was conducted collaboratively, with team members discussing task allocation, feature priorities, and implementation strategies. The planning process focused on expanding application functionality, particularly in areas such as user authentication, food item management, and user interface enhancements.
+The team conducted an informal sprint retrospective at the conclusion of Sprint 2 to evaluate overall progress, challenges, and areas for improvement. While the retrospective was not conducted in a highly formalized setting, key discussion points were communicated among team members and documented through shared notes and commit history.
 
-The team outlined key goals for the sprint, including:
+During the retrospective, the team identified several important observations:
 
-* Implementing CRUD operations for food items
-* Improving user experience across pages
-* Strengthening backend logic and data handling
-* Enhancing overall application structure
+* **What went well:**
+  The team successfully implemented core backend and frontend features, including food item management and user authentication. Collaboration between frontend and backend development was effective, allowing for steady progress.
 
-While formal written minutes were limited, planning decisions were effectively tracked through GitHub activity, including commits, branches, and task distribution among team members, as well as regular communication on WhatsApp. Each member selected responsibilities aligned with their contributions, ensuring coverage of both frontend and backend development.
+* **Challenges encountered:**
+  Some integration issues arose, particularly with data handling (e.g., ensuring user-specific data was properly filtered). Additionally, coordination between team members working on overlapping files (such as controllers) required clarification.
 
-As the sprint progressed, the team adapted to challenges by refining initial plans and redistributing tasks when necessary. This flexibility allowed the team to meet sprint objectives while continuously improving workflow and collaboration practices.
+* **Action items / Improvements:**
+  The team agreed to improve communication regarding shared components, establish clearer separation of responsibilities, and test features more thoroughly before merging changes. Greater emphasis was placed on version control practices, including branch management and pull requests.
 
-Overall, the sprint planning process was effective in guiding development, though future sprints would benefit from more structured documentation of meeting minutes and clearer tracking of assigned tasks.
+Although formal meeting minutes were not consistently recorded, the team maintained progress through GitHub commits and ongoing communication on WhatsApp. Action items identified during the retrospective were followed up in subsequent work, leading to improvements in code organization, and overall functionality.
