@@ -1,4 +1,4 @@
-[text](url)**Home Page**
+**Home Page**
 - [[Home]]
 - [[Scrum Meetings]]
 
