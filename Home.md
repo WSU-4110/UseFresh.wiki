@@ -20,5 +20,5 @@ UseFresh is a web application that helps users keep track of soon to expire ingr
 
 ## Documentation
 
-Sprint Plans, Sprint Backlogs, and Scrum Meeting notes can all be
+Sprint Plans, Sprint Backlogs, Sprint Retrospective, and Scrum Meeting notes can all be
 found in the sidebar navigation.
