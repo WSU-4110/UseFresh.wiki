@@ -1,4 +1,4 @@
-**Home Page**
+[text](url)**Home Page**
 - [[Home]]
 - [[Scrum Meetings]]
 
@@ -8,6 +8,9 @@
 - [[Sprint 3]]
 
 **Sprint Retrospective**
+- [[Sprint 1]]
+- [[Sprint 2]]
+- [[Sprint 3]]
 
 **Backlogs for Sprints**
 - [[Sprint Backlog]]
