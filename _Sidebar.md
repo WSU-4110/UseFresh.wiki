@@ -28,6 +28,6 @@
 - [Meeting 11](Scrum-Meeting-11-3-9)
 - [Meeting 12](Scrum-meeting-12-3-26)
 - [Meeting 13](Scrum-Meeting-13-04-03)
-[Meeting 14](Scrum-Meeting-14-‐-Final-(4-3))
+- [Meeting 14](Scrum-Meeting-14-‐-Final-(4-3))
 
 **[[Unit Testing]]**
