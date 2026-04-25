@@ -2,7 +2,7 @@
 - [[Home]]
 - [[Scrum Meetings]]
 
-**Sprint Plans**
+**Sprint Retrospective**
 - [[Sprint 1]]
 - [[Sprint 2]]
 - [[Sprint 3]]
@@ -12,4 +12,4 @@
 
 **Scrum Meetings**
 - [[Scrum Meeting 1 1 21]]
-- [[2 1 26]]
+- [[Scrum Meeting 2 1 26]]
