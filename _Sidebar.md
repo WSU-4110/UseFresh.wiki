@@ -1,6 +1,5 @@
 **Home Page**
 - [[Home]]
-- [[Scrum Meetings]]
 
 **Sprint Planning**
 - [[Sprint 1]]
