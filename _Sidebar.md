@@ -8,9 +8,9 @@
 - [[Sprint 3]]
 
 **Sprint Retrospective**
-- [[Sprint 1]]
-- [[Sprint 2]]
-- [[Sprint 3]]
+- [[Sprint 1 Retrospective]]
+- [[Sprint 2 Retrospective]]
+- [[Sprint 3 Retrospective]]
 
 **Backlogs for Sprints**
 - [[Sprint Backlog]]
