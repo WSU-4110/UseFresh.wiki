@@ -16,7 +16,7 @@
 - [[Sprint Backlog]]
 
 **Scrum Meetings**
-- [[Scrum Meeting 1 1 21]]
+- [Meeting 1][[Scrum Meeting 1 1 21]]
 - [[Scrum Meeting 2 1 26]]
 - [[Scrum Meeting 3 2 2]]
 - [[Scrum Meeting 4 2 5]]
