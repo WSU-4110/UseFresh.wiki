@@ -10,7 +10,7 @@ During sprint 3 there was significant progress on improving the functionality of
 
 ## What did not go as well
 
-Certain features were must most complex and difficult to combine since at times one part of the system relied on another part. Furthermore, the team was able to create the functional features, but it needed some debugging and polishing before it was finalized and pushed to the main branch. 
+Certain features were difficult to combine since at times one part of the system relied on another part. Furthermore, the team was able to create the functional features, but it needed some debugging and polishing before it was finalized and pushed to the main branch. 
 
 ## Plans if there was another sprint
 
