@@ -6,7 +6,7 @@ At the end of Sprint 3 the team conducted a 30-minute meeting which focused on t
 
 ## What went well
 
-During sprint 3 there was significant progress on improving the functionality of the application and boosting overall user experience when navigating across the application. Features in relation to resetting user password, suggesting recipes for different mealtimes, sorting and searching food items were further developed and refined. Furthermore, the connection between the frontend, backend, and the AI component was also improved. Finally, the team was able to collaborate and combine each part of their code with one another with less difficulty in comparison to other sprints due to constant communication and assistance between members. 
+During sprint 3 there was significant progress on improving the functionality of the application and boosting overall user experience when navigating across the application. Features in relation to resetting user password, suggesting recipes for different mealtimes, sorting and searching food items were further developed and refined. Furthermore, the connection between the frontend, backend, and the AI component was also improved. Finally, the team was able to collaborate and combine each part of their code with one another and the process seemed to go better in comparison to other sprints due to constant communication and assistance between members. 
 
 ## What did not go as well
 
